@@ -76,6 +76,8 @@ Após todas as definições teóricas, como objetivos, cronograma, etc. finalmen
 
 * O segundo passo foi integrar ao cenário principal um minimapa feito a partir do uso de uma câmera posicionada acima de cada personagem ortogonalmente a ele, a renderização da imagem é feita a partir de um recurso de UI chamado Raw Image. Além disso, como o edifício do Campus é composto por mais de um andar houve a necessidade da criação de um Layer denominado "MinimapIgnore" que contem os objetos 3D usados como teto de cada andar. Para conclusão desse objetivo falta elaborar uma forma de efetivamente essa ferramenta atuar como ajuda para os usuários na localização dentro das dependências do Campus.
 
+![jogo](https://github.com/Pamela-ra/PI-3/assets/134747459/0044e8c6-d7fa-4d6f-84aa-6fa14b8e3595)
+
 Além do minimapa criou-se um InputFild onde o usuário poderá digitar sua mensagem e um botão de envio dessa mensagem, a ideia é que no futuro esses componentes sejam ativados na tela através do clique e o usuário tenha duas opções: chat privado, onde apenas o outro usuário com quem está interagindo possa ver o que está sendo digitado. Ou, chat público, onde qualquer usuário no mesmo ambiente possa ver a mensagem.
 
 Em paralelo a essas atividades estamos realizando diversos testes a fim de aprimorar o método utilizado para oferecer o uso em rede do aplicativo.
