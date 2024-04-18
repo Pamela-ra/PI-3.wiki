@@ -1,0 +1,97 @@
+# CAMPUS 3D INTERATIVO
+
+## INTRODUÇÃO
+É notório que ao longo dos últimos anos as tecnologias vêm desempenhando um crescente e significativo papel no que diz respeito a transformação das formas de ensino tradicionais. Uma vertente não tão comum, mas com grande potencial, é a simulação tridimensional (3D), que pode trazer uma roupagem revolucionária para as interações dentro das instalações do Instituto Federal de Santa Cataria Campus Itajaí.
+
+Através de uma simulação 3D é possível recriar os espaços físicos do Campus com a precisão máxima, modelando espaços como salas de aula, bibliotecas, áreas de convívio, secretaria e até laboratórios o que permite ao usuário explorar virtualmente as dependências do Campus independente de sua localização física.
+
+Esse motivo nos incentivou a desenvolver esta ferramenta que oferece um leque de opções de uso e fins, visto que, alunos novos que desejam entrar na instituição podem explorar o Campus virtualmente, quebrando possivelmente a ansiedade gerada pelo desconhecido e contrapondo-a com um sentimento de pertencimento para com a instituição. De igual forma, a interação existente entre usuário e as dependências do campus traz uma abordagem totalmente inovadora na área da educação superior, que pode, ao longo do tempo, sanar as lacunas de interação física que pelos mais deliberados motivos possam ter ocorrido. De mesmo modo, a interação dos usuários com o Chatbot dos servidores pode trazer mais conhecimento aos usuários e mais fluidez aos processos burocráticos da instituição.
+
+Durante o semestre de 2023.2 na disciplina de Projeto Integrador II apareceu a oportunidade de dar inicio a esse projeto, mas no final dos seis meses houve a percepção de diversas possibilidades de aprimorar a ideia inicial, a partir disso, deu-se início ao projeto atual.
+
+
+## Revisão da literatura
+### 2023.2
+Para a elaboração do projeto inicial usamos alguns artigos focados em criação de ambientes 3D.
+
+O artigo “[O estudo da engine unity 3D e blender aplicada em um observatório virtual](https://revistas.unipam.edu.br/index.php/perquirere/article/view/3500/1041)” escrito por J. D. Azevêdo e P. M. Souza, aborda a criação de um modelo de Campus virtual utilizando o Unity 3D e Blender, ele integra as Engines para desenvolver um ambiente virtual imersivo simulando o Campus real, o que permite que os usuários explorem os espaços do Campus através de avatares, obtendo interações na forma de informações sobre alguns cursos disponíveis na Instituição.   
+
+O artigo “[Um Ambiente Virtual Interativo em 3D para o Projeto Tamar-ICMBio / Praia do Forte - BA](https://periodicos.univali.br/index.php/acotb/article/view/6392)” L. R. Bisolo e C. H. Bughi, descreve o desenvolvimento de um ambiente virtual interativo em 3D acessado via Internet, que simula um ambiente real. É concebido utilizando conceitos e ferramentas de desenvolvimento de jogos, com o objetivo de permitir o conhecimento do ambiente real sem a necessidade de presença física. Para isso, o ambiente virtual desenvolvido possui grande abrangência de detalhes de maneira a fazer o usuário se sentir estimulado a explorá-lo.
+
+O artigo “[Modelagem e Interação em Ambiente 3D Utilizando Blender e Unity](http://riut.utfpr.edu.br/jspui/bitstream/1/13391/1/MD_COADS_2015_2_11.pdf)” escrito por R. Novelli, propõe a virtualização de ambientes, permitindo a exploração de instituições de ensino através de visitas virtuais interativas. O foco recai na criação de um ambiente virtual para um bloco da UTFPR, Campus Medianeira, onde os usuários podem navegar, interagir e acessar informações sobre o curso, disciplinas e pesquisas. A criação do projeto se vale das ferramentas Unity e Blender, que possibilitam a construção de ambientes 3D e a integração de elementos interativos.
+
+### 2024.1 - PI3
+Para o semestre atual os artigos utilizados trazem maior conhecimento sobre as possíveis formas de interação em um ambiente 3D criado com objetivos institucionais de aprendizagem e/ou recreação.
+
+### Desenvolvendo um Jogo Para Ensinar Física com Unity 3D - Autor: Ricella Delunardo Torres (2015)
+Nesse artigo Torres D. traz à tona a realidade educativa dos jogos virtuais, aos quais, segundo a autora, oportunizam o aprendizado e desenvolvimento de novas habilidades. Assim, baseando-se na arquitetura básica de jogos famosos como DK, Tomb Raider e Silent Hill, o Game desenvolvido pela autora mescla um tom de aventura com um ensino indireto de conceitos de Física e matemática básica.
+Dessa forma, o usuário é exposto a situações problemáticas, onde, para superálas e avançar no game, o mesmo deve utilizar a física e matemática. Com isso, o jogador deverá passar por alguns diferentes cenários visando explorar os ambientes virtualmente criados e concluir os objetivos do game.
+
+De forma análoga, utilizaremos os conceitos de desenvolvimento de cenário,
+movimentação de personagem, interação com ambientes, física de colisão e
+informativos sobre os cenários.
+
+### Estratégias de Aprendizado Tangencial Aplicadas em um Jogo de Modelagem 3D para Animação - Autor: Denis Marcelino; Nicholas Bruggner Grassi (2023)
+Este artigo relata o desenvolvimento de um protótipo de jogo para computador que tem como intuito facilitar o aprendizado sobre práticas corretas de modelagem 3D. A principal abordagem do autor é o aprendizado tangencial, que consiste em ensinar através de uma experiência não formal e descontraída, o que, segundo o mesmo, impulsionando o jogador a buscar além do material contido no jogo. O jogo consiste em dois momentos principais: informativo e prático avaliado. Assim, utilizando a plataforma Unity o jogo pode ser desenvolvido, trazendo uma experiência básica sobre modelagem 3D através de um jogo.
+
+De igual forma, utilizaremos esse artigo para a implementação dos métodos de diálogo com usuário, apresentação de conteúdos e lógicas de menu.
+
+### Desenvolvimento de Sistema Web e Mobile Educacional para Ambiente de Aprendizagem 3D - Autor: Shósthenes Oliveira Lima; Janeise de Lima Meira (2023)
+O autor traz neste artigo uma investigação sobre a eficácia de um sistema educacional web e mobile baseado em ambientes virtuais 3D. Esse estudo foi aplicado nos alunos do curso de Sistemas de Informação com o intuito de estimular a inteligência e o interesse dos mesmo. Utilizando metodologias que permitem o aprendizado individual, visto que, a experiência do usuário é diferenciada e individual. Todavia, os resultados revelaram uma melhoria satisfatória na aprendizagem dos alunos, destacando a importância das simulações em 3D no processo de ensino-aprendizagem.
+
+Do artigo em questão é possível extrair informações sobre as ferramentas úteis do Unity para conclusão dos objetivos, além de ser uma ótima base para entender a aplicabilidade e as vantagens do uso de Realidade Virtual para ensino e aprendizagem.
+
+### META C8: Uma Experiência em Realidade Virtual para Divulgar o Campus 8 da Universidade de Caxias do Sul. - Autor: Yago Quadri Dornelles (2023)
+Nesse artigo, o autor busca criar uma experiência de realidade virtual envolvente para promover o Campus 8 da Universidade de Caxias do Sul. O autor aborda os conceitos de realidade virtual, imersão e presença virtual, visando assim, esclarecer as concepções de uma aplicação imersiva, e assim, embasar-se para produzir uma. Dessa forma, alguns jogos foram analisados para averiguar como essas técnicas foram aplicadas e qual a funcionalidade das mesmas no decorrer da experiência. Com base nisso, uma modelagem 3D do Campus 8 da UCS foi construída, e, posteriormente, integrada a uma realidade virtual, assim, o produto foi testado com usuários para entender o quanto eles se sentiam imersos no ambiente virtual e os resultados foram computados como forma de feedback ao projeto.
+
+Assim como o nosso projeto, esse autor decidiu oferecer aos usuários um ambiente virtual imersivo, através desse artigo podemos aprender táticas para manter os usuários conectados com nosso aplicativo através de uma simulação dinâmica e divertida.
+
+
+## Materiais e Métodos
+
+### MATERIAIS
+Como o projeto final é um aplicativo  os materiais utilizados serão apenas os seguintes softwares:
+
+* Unity;
+
+* Microsoft Visual Studio;
+
+* Photon Engine
+
+* Mixamo.
+
+### MÉTODOS
+Ao final da disciplina de PI 2 deu-se início ao planejamento de possíveis melhorias ao resultado final obtido. Após algumas discussões percebeu-se que o melhor caminho era encontrar alternativas que aumentassem a satisfação do usuário com a experiência ofertada.
+Pensando nisso traçamos alguns objetivos e prazos para evitar problemas futuros relacionados ao tempo de execução.
+
+[Clique aqui](https://sites.google.com/view/ifsc-itj-del-eng-pi2-23-2-pm/desenvolvimento) para descobrir os avanços iniciais do aplicativo.
+
+Após todas as definições teóricas, como objetivos, cronograma, etc. finalmente serem concluídas. 
+
+* O primeiro passo foi a criação de uma nova cena de "cadastro" onde o usuário informa seu nome que é de total importância para que seja possível identificar os usuários já que são ofertados apenas dois personagens não editáveis e também, nessa cena é possível escolher entre três tipos de usuário: visitante, aluno ou servidor. Nesse primeiro momento a definição do modo de usuário não impacta na experiência, mas um dos objetivos é oferecer experiências personalizadas dependentes dessa informação. Para a criação dessa cena foram usados alguns componentes de UI como InputField, Button e Dropdown e, também uma imagem de fundo e o logo do IFSC.
+
+![Cadastro](https://github.com/Pamela-ra/PI-3/assets/134747459/2ecc230a-4d21-41e9-87aa-5a18563d5090)
+
+[Clique aqui](https://github.com/Pamela-ra/PI-3/blob/main/Interface%20de%20Usu%C3%A1rio%20PI2/Assets/SCRIPTS/CadastroController.cs) para acessar o código  utilizado para permitir que a informação do nome seja exibida acima da cabeça do usuário no cenário principal.
+
+* O segundo passo foi integrar ao cenário principal um minimapa feito a partir do uso de uma câmera posicionada acima de cada personagem ortogonalmente a ele, a renderização da imagem é feita a partir de um recurso de UI chamado Raw Image. Além disso, como o edifício do Campus é composto por mais de um andar houve a necessidade da criação de um Layer denominado "MinimapIgnore" que contem os objetos 3D usados como teto de cada andar. Para conclusão desse objetivo falta elaborar uma forma de efetivamente essa ferramenta atuar como ajuda para os usuários na localização dentro das dependências do Campus.
+
+Além do minimapa criou-se um InputFild onde o usuário poderá digitar sua mensagem e um botão de envio dessa mensagem, a ideia é que no futuro esses componentes sejam ativados na tela através do clique e o usuário tenha duas opções: chat privado, onde apenas o outro usuário com quem está interagindo possa ver o que está sendo digitado. Ou, chat público, onde qualquer usuário no mesmo ambiente possa ver a mensagem.
+
+Em paralelo a essas atividades estamos realizando diversos testes a fim de aprimorar o método utilizado para oferecer o uso em rede do aplicativo.
+No último teste realizado, utilizando a ferramenta de análise do próprio Photon, percebemos que apesar de ter mais de dois usuários conectados ao servidor ao mesmo tempo e utilizando a mesma rede não é possível efetivar a interação entre eles.
+
+![photon](https://github.com/Pamela-ra/PI-3/assets/134747459/d6550e7f-10fd-4833-af17-2a107d29f060)
+
+## Resultados
+[Incluir e comentar sobre: ​​Diagrama final do protótipo, descrição dos testes realizados, apresentação e análise dos resultados dos testes realizados, fotos, diagramas, tabelas comparativas.]
+
+## Conclusão
+### Dificuldades encontradas
+[Apresente as dificuldades durante o longo desenvolvimento do seu trabalho.]
+
+### Sugestões para trabalhos futuros
+[Apresente suas sugestões de trabalhos futuros.]
+
+## Referências
+[Inserir todas as referências utilizadas. Sugira-se o uso do site referenciabibliografica.net para a geração das referências. Veja o exemplo abaixo.]
