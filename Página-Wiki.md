@@ -27,8 +27,7 @@ Para o semestre atual os artigos utilizados trazem maior conhecimento sobre as p
 Nesse artigo Torres D. traz à tona a realidade educativa dos jogos virtuais, aos quais, segundo a autora, oportunizam o aprendizado e desenvolvimento de novas habilidades. Assim, baseando-se na arquitetura básica de jogos famosos como DK, Tomb Raider e Silent Hill, o Game desenvolvido pela autora mescla um tom de aventura com um ensino indireto de conceitos de Física e matemática básica.
 Dessa forma, o usuário é exposto a situações problemáticas, onde, para superálas e avançar no game, o mesmo deve utilizar a física e matemática. Com isso, o jogador deverá passar por alguns diferentes cenários visando explorar os ambientes virtualmente criados e concluir os objetivos do game.
 
-De forma análoga, utilizaremos os conceitos de desenvolvimento de cenário,
-movimentação de personagem, interação com ambientes, física de colisão e
+De forma análoga, utilizaremos os conceitos de desenvolvimento de cenário, movimentação de personagem, interação com ambientes, física de colisão e
 informativos sobre os cenários.
 
 ### Estratégias de Aprendizado Tangencial Aplicadas em um Jogo de Modelagem 3D para Animação - Autor: Denis Marcelino; Nicholas Bruggner Grassi (2023)
@@ -80,7 +79,7 @@ Após todas as definições teóricas, como objetivos, cronograma, etc. finalmen
 
 Além do minimapa criou-se um InputFild onde o usuário poderá digitar sua mensagem e um botão de envio dessa mensagem, a ideia é que no futuro esses componentes sejam ativados na tela através do clique e o usuário tenha duas opções: chat privado, onde apenas o outro usuário com quem está interagindo possa ver o que está sendo digitado. Ou, chat público, onde qualquer usuário no mesmo ambiente possa ver a mensagem.
 
-Em paralelo a essas atividades estamos realizando diversos testes a fim de aprimorar o método utilizado para oferecer o uso em rede do aplicativo.
+* Em paralelo a essas atividades estamos realizando diversos testes a fim de aprimorar o método utilizado para oferecer o uso em rede do aplicativo.
 No último teste realizado, utilizando a ferramenta de análise do próprio Photon, percebemos que apesar de ter mais de dois usuários conectados ao servidor ao mesmo tempo e utilizando a mesma rede não é possível efetivar a interação entre eles.
 
 ![photon](https://github.com/Pamela-ra/PI-3/assets/134747459/d6550e7f-10fd-4833-af17-2a107d29f060)
