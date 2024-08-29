@@ -73,7 +73,7 @@ Após todas as definições teóricas, como objetivos, cronograma, etc. finalmen
 
 [Clique aqui](https://github.com/Pamela-ra/PI-3/blob/main/Interface%20de%20Usu%C3%A1rio%20PI2/Assets/SCRIPTS/CadastroController.cs) para acessar o código  utilizado para permitir que a informação do nome seja exibida acima da cabeça do usuário no cenário principal.
 
-* O segundo passo foi integrar ao cenário principal um minimapa feito a partir do uso de uma câmera posicionada acima de cada personagem ortogonalmente a ele, a renderização da imagem é feita a partir de um recurso de UI chamado Raw Image. Além disso, como o edifício do Campus é composto por mais de um andar houve a necessidade da criação de um Layer denominado "MinimapIgnore" que contem os objetos 3D usados como teto de cada andar. Para conclusão desse objetivo falta elaborar uma forma de efetivamente essa ferramenta atuar como ajuda para os usuários na localização dentro das dependências do Campus.
+* O segundo passo foi integrar ao cenário principal um minimapa feito a partir do uso de uma câmera posicionada acima de cada personagem ortogonalmente a ele, a renderização da imagem é feita a partir de um recurso de UI chamado Raw Image. Além disso, como o edifício do Campus é composto por mais de um andar houve a necessidade da criação de um Layer denominado "MinimapIgnore" que contem os objetos 3D usados como teto de cada andar.
 
 ![jogo](https://github.com/Pamela-ra/PI-3/assets/134747459/0044e8c6-d7fa-4d6f-84aa-6fa14b8e3595)
 
