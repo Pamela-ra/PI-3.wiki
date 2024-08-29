@@ -132,11 +132,15 @@ Para otimizar nossa cena, depois de acionar uma vez a tecla Z, a instrução inf
 ## Resultados
 
 Após a implementação das melhorias propostas, o projeto alcançou vários avanços significativos:
-*A introdução de uma nova cena de cadastro permitiu uma identificação mais personalizada dos usuários, possibilitando a escolha entre três tipos de usuário: visitante, aluno e servidor. Esse cadastro permite personalizar a experiência do usuário.  A interface utiliza componentes como InputField, Button, Dropdown, e imagens para oferecer uma experiência amigável e intuitiva.
-*A inclusão de um minimapa no cenário principal, utilizando uma câmera ortogonal e a UI de Raw Image, melhorou a navegação e orientação dos jogadores dentro do ambiente virtual. A adição da camada "MinimapIgnore" garantiu que elementos indesejados, como tetos dos andares, fossem corretamente ignorados pelo minimapa.
-*Foi implementado um sistema de chat que permite comunicação entre os usuários. A tecla X ativa o campo de chat, permitindo que o usuário digite mensagens, enquanto desativa a movimentação do personagem para evitar conflitos de entrada. Essa funcionalidade foi integrada para proporcionar uma experiência mais imersiva e interativa.
-*Um dos grandes avanços foi a criação de uma experiência guiada por um NPC (Joe) para os visitantes. O NPC conduz os usuários em um tour pelos pontos de interesse do campus, oferecendo uma visão geral da infraestrutura. Para isso, foi necessária a criação de um novo modelo 3D para o NPC e a configuração de um Animator que controla suas animações de andar e falar. Inicialmente, tentamos utilizar o sistema AI Navigation da Unity para controlar a movimentação do NPC. No entanto, problemas com a implementação levaram à decisão de controlar a movimentação via script. Foram definidos pontos de tour pelo campus, que o NPC segue para realizar o tour guiado. Isso proporcionou maior controle sobre o comportamento do NPC e uma experiência mais previsível para o usuário.
-*Para facilitar a usabilidade, foram criadas instruções que podem ser ativadas durante o jogo. A tecla H exibe um painel de ajuda na cena de escolha de personagem, enquanto a tecla Z ativa instruções na cena de jogo. A otimização foi feita para que, após a primeira ativação da tecla Z, a mensagem de instrução sumisse, mas a funcionalidade do painel de ajuda permanecesse ativa.
+* A introdução de uma nova cena de cadastro permitiu uma identificação mais personalizada dos usuários, possibilitando a escolha entre três tipos de usuário: visitante, aluno e servidor. Esse cadastro permite personalizar a experiência do usuário.  A interface utiliza componentes como InputField, Button, Dropdown, e imagens para oferecer uma experiência amigável e intuitiva.
+
+* A inclusão de um minimapa no cenário principal, utilizando uma câmera ortogonal e a UI de Raw Image, melhorou a navegação e orientação dos jogadores dentro do ambiente virtual. A adição da camada "MinimapIgnore" garantiu que elementos indesejados, como tetos dos andares, fossem corretamente ignorados pelo minimapa.
+
+* Foi implementado um sistema de chat que permite comunicação entre os usuários. A tecla X ativa o campo de chat, permitindo que o usuário digite mensagens, enquanto desativa a movimentação do personagem para evitar conflitos de entrada. Essa funcionalidade foi integrada para proporcionar uma experiência mais imersiva e interativa.
+
+* Um dos grandes avanços foi a criação de uma experiência guiada por um NPC (Joe) para os visitantes. O NPC conduz os usuários em um tour pelos pontos de interesse do campus, oferecendo uma visão geral da infraestrutura. Para isso, foi necessária a criação de um novo modelo 3D para o NPC e a configuração de um Animator que controla suas animações de andar e falar. Inicialmente, tentamos utilizar o sistema AI Navigation da Unity para controlar a movimentação do NPC. No entanto, problemas com a implementação levaram à decisão de controlar a movimentação via script. Foram definidos pontos de tour pelo campus, que o NPC segue para realizar o tour guiado. Isso proporcionou maior controle sobre o comportamento do NPC e uma experiência mais previsível para o usuário.
+
+* Para facilitar a usabilidade, foram criadas instruções que podem ser ativadas durante o jogo. A tecla H exibe um painel de ajuda na cena de escolha de personagem, enquanto a tecla Z ativa instruções na cena de jogo. A otimização foi feita para que, após a primeira ativação da tecla Z, a mensagem de instrução sumisse, mas a funcionalidade do painel de ajuda permanecesse ativa.
 
 
 ## Conclusão
@@ -149,14 +153,21 @@ Durante o desenvolvimento do projeto, enfrentamos algumas dificuldades, principa
 
 ### Sugestões para trabalhos futuros
 Para trabalhos futuros, sugerimos:
-*Desenvolver experiências mais personalizadas para cada tipo de usuário (visitante, aluno, servidor), ajustando os conteúdos e as interações baseadas na escolha feita no cadastro.
-*Continuar aprimorando a funcionalidade de uso em rede, garantindo que múltiplos usuários possam interagir simultaneamente no ambiente virtual sem problemas de conectividade.
-*Explorar o uso de inteligência artificial para melhorar a interação do NPC com os usuários, tornando o tour mais dinâmico e responsivo às ações do jogador.
-***Expansão do Conteúdo Educacional:** Incluir mais pontos de interesse no tour guiado, integrando informações educativas e interativas para enriquecer a experiência dos usuários, especialmente para os visitantes.
+
+* Desenvolver experiências mais personalizadas para cada tipo de usuário (visitante, aluno, servidor), ajustando os conteúdos e as interações baseadas na escolha feita no cadastro.
+
+* Continuar aprimorando a funcionalidade de uso em rede, garantindo que múltiplos usuários possam interagir simultaneamente no ambiente virtual sem problemas de conectividade.
+
+* Explorar o uso de inteligência artificial para melhorar a interação do NPC com os usuários, tornando o tour mais dinâmico e responsivo às ações do jogador.
+
+* **Expansão do Conteúdo Educacional:** Incluir mais pontos de interesse no tour guiado, integrando informações educativas e interativas para enriquecer a experiência dos usuários, especialmente para os visitantes.
 
 ## Referências
-*Unity Documentation. "NavMesh - Unity Documentation". Disponível em: https://docs.unity3d.com/Manual/class-NavMesh.html.
-*Photon Engine. "Photon Unity Networking - PUN 2". Disponível em: https://www.photonengine.com/en-US/PUN.
-*Mixamo. "Mixamo Character Animation". Disponível em: https://www.mixamo.com/.
-*IFSC. "Instituto Federal de Santa Catarina". Disponível em: https://www.ifsc.edu.br/.
+* Unity Documentation. "NavMesh - Unity Documentation". Disponível em: https://docs.unity3d.com/Manual/class-NavMesh.html.
+
+* Photon Engine. "Photon Unity Networking - PUN 2". Disponível em: https://www.photonengine.com/en-US/PUN.
+
+* Mixamo. "Mixamo Character Animation". Disponível em: https://www.mixamo.com/.
+
+* IFSC. "Instituto Federal de Santa Catarina". Disponível em: https://www.ifsc.edu.br/.
 
