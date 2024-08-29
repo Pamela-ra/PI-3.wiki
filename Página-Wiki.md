@@ -77,12 +77,20 @@ Após todas as definições teóricas, como objetivos, cronograma, etc. finalmen
 
 ![jogo](https://github.com/Pamela-ra/PI-3/assets/134747459/0044e8c6-d7fa-4d6f-84aa-6fa14b8e3595)
 
-Além do minimapa criou-se um InputFild onde o usuário poderá digitar sua mensagem e um botão de envio dessa mensagem, a ideia é que no futuro esses componentes sejam ativados na tela através do clique e o usuário tenha duas opções: chat privado, onde apenas o outro usuário com quem está interagindo possa ver o que está sendo digitado. Ou, chat público, onde qualquer usuário no mesmo ambiente possa ver a mensagem.
+Além do minimapa criou-se um InputFild onde o usuário poderá digitar sua mensagem e um botão de envio dessa mensagem. Esse campo fica oculto até que o usuário pressione a tecla X. Com essa abordagem foi necessária também algumas modificações de script que impedem que o personagem se mova caso o usuário pressionar as teclas de movimentação (A,W,S,D) com o chat ativo.
 
 * Em paralelo a essas atividades estamos realizando diversos testes a fim de aprimorar o método utilizado para oferecer o uso em rede do aplicativo.
 No último teste realizado, utilizando a ferramenta de análise do próprio Photon, percebemos que apesar de ter mais de dois usuários conectados ao servidor ao mesmo tempo e utilizando a mesma rede não é possível efetivar a interação entre eles.
 
 ![photon](https://github.com/Pamela-ra/PI-3/assets/134747459/d6550e7f-10fd-4833-af17-2a107d29f060)
+
+* Para permitir uma experiência única para os visitantes foi necessária a implementação de uma nova função, em um dos scripts que antes era usado apenas para armazenar o Nickname e agora guarda, também, a informação do tipo de usuário escolhido pelo jogador na cena de cadastro. 
+A experiência única citada anteriormente é a possibilidade de um tuor guiado por um NPC pelas dependências do Campus a fim de mostrar de maneira sucinta a infraestrutura presente.
+
+Para escolha do NPC usamos novamente o mixamo. Dessa vez, o personagem escolhido foi o Joe.
+![joe](https://github.com/user-attachments/assets/6f5ae254-3574-478f-8feb-40be505b8870)
+
+
 
 ## Resultados
 [Incluir e comentar sobre: ​​Diagrama final do protótipo, descrição dos testes realizados, apresentação e análise dos resultados dos testes realizados, fotos, diagramas, tabelas comparativas.]
