@@ -67,24 +67,24 @@ Pensando nisso traçamos alguns objetivos e prazos para evitar problemas futuros
 
 Após todas as definições teóricas, como objetivos, cronograma, etc. finalmente serem concluídas. 
 
-* O primeiro passo foi a criação de uma nova cena de "cadastro" onde o usuário informa seu nome que é de total importância para que seja possível identificar os usuários já que são ofertados apenas dois personagens não editáveis e também, nessa cena é possível escolher entre três tipos de usuário: visitante, aluno ou servidor. Nesse primeiro momento a definição do modo de usuário não impacta na experiência, mas um dos objetivos é oferecer experiências personalizadas dependentes dessa informação. Para a criação dessa cena foram usados alguns componentes de UI como InputField, Button e Dropdown e, também uma imagem de fundo e o logo do IFSC.
+O primeiro passo foi a criação de uma nova cena de "cadastro" onde o usuário informa seu nome que é de total importância para que seja possível identificar os usuários já que são ofertados apenas dois personagens não editáveis e também, nessa cena é possível escolher entre três tipos de usuário: visitante, aluno ou servidor. Nesse primeiro momento a definição do modo de usuário não impacta na experiência, mas um dos objetivos é oferecer experiências personalizadas dependentes dessa informação. Para a criação dessa cena foram usados alguns componentes de UI como InputField, Button e Dropdown e, também uma imagem de fundo e o logo do IFSC.
 
 ![Cadastro](https://github.com/Pamela-ra/PI-3/assets/134747459/2ecc230a-4d21-41e9-87aa-5a18563d5090)
 
 [Clique aqui](https://github.com/Pamela-ra/PI-3/blob/main/Interface%20de%20Usu%C3%A1rio%20PI2/Assets/SCRIPTS/CadastroController.cs) para acessar o código  utilizado para permitir que a informação do nome seja exibida acima da cabeça do usuário no cenário principal.
 
-* O segundo passo foi integrar ao cenário principal um minimapa feito a partir do uso de uma câmera posicionada acima de cada personagem ortogonalmente a ele, a renderização da imagem é feita a partir de um recurso de UI chamado Raw Image. Além disso, como o edifício do Campus é composto por mais de um andar houve a necessidade da criação de um Layer denominado "MinimapIgnore" que contem os objetos 3D usados como teto de cada andar.
+O segundo passo foi integrar ao cenário principal um minimapa feito a partir do uso de uma câmera posicionada acima de cada personagem ortogonalmente a ele, a renderização da imagem é feita a partir de um recurso de UI chamado Raw Image. Além disso, como o edifício do Campus é composto por mais de um andar houve a necessidade da criação de um Layer denominado "MinimapIgnore" que contem os objetos 3D usados como teto de cada andar.
 
 ![jogo](https://github.com/Pamela-ra/PI-3/assets/134747459/0044e8c6-d7fa-4d6f-84aa-6fa14b8e3595)
 
 Além do minimapa criou-se um InputFild onde o usuário poderá digitar sua mensagem e um botão de envio dessa mensagem. Esse campo fica oculto até que o usuário pressione a tecla X. Com essa abordagem foi necessária também algumas modificações de script que impedem que o personagem se mova caso o usuário pressionar as teclas de movimentação (A,W,S,D) com o chat ativo.
 
-* Em paralelo a essas atividades estamos realizando diversos testes a fim de aprimorar o método utilizado para oferecer o uso em rede do aplicativo.
+Em paralelo a essas atividades estamos realizando diversos testes a fim de aprimorar o método utilizado para oferecer o uso em rede do aplicativo.
 No último teste realizado, utilizando a ferramenta de análise do próprio Photon, percebemos que apesar de ter mais de dois usuários conectados ao servidor ao mesmo tempo e utilizando a mesma rede não é possível efetivar a interação entre eles.
 
 ![photon](https://github.com/Pamela-ra/PI-3/assets/134747459/d6550e7f-10fd-4833-af17-2a107d29f060)
 
-* Para permitir uma experiência única para os visitantes foi necessária a implementação de uma nova função, em um dos scripts que antes era usado apenas para armazenar o Nickname e agora guarda, também, a informação do tipo de usuário escolhido pelo jogador na cena de cadastro. 
+Para permitir uma experiência única para os visitantes foi necessária a implementação de uma nova função, em um dos scripts que antes era usado apenas para armazenar o Nickname e agora guarda, também, a informação do tipo de usuário escolhido pelo jogador na cena de cadastro. 
 A experiência única citada anteriormente é a possibilidade de um tuor guiado por um NPC pelas dependências do Campus a fim de mostrar de maneira sucinta a infraestrutura presente.
 
 Para escolha do NPC usamos novamente o mixamo. Dessa vez, o personagem escolhido foi o Joe.
@@ -102,14 +102,31 @@ Se o jogador recusar ele pode continuar usando as outras funcionalidades present
 Para permitir a navegação do NPC pelo Campus, inicialmente tentamos usar um Asset da Unity chamado AI Navigation, que é um sistema de navegação que permite a criação de personagens que podem se mover de forma inteligente pelo ambiente. Mas depois de algumas tentativas falhas decidimos controlar a movimentação do NPC através de um script.
  
 ![problema 1, navmesh](https://github.com/user-attachments/assets/cfedf556-cca7-486c-9311-8e6d9aefa41d)
+
 ![problema 2, navmesh](https://github.com/user-attachments/assets/ad795c54-0312-46ef-8d8b-670823711a0d)
+
 ![problema 3, navmesh](https://github.com/user-attachments/assets/a02d2ae6-c339-4c50-aacc-4991a9df5e54)
 
 Diante disso, pré definimos alguns "TuorPoints" em diferentes pontos por onde achamos conveniente a ida do usuário acompanhado do NPC. Integrando todas essas informações e configurando o que chamamos de chatLines foi possível completar mais esse objetivo do projeto.
 
+![Tuor](https://github.com/user-attachments/assets/651daef0-f947-4e04-ad68-4b7fdc3f644b)
+
 Conforme o planejado, o próximo passo foi criar "instruções" integradas a cena para permitir que novos usuários consigam desfrutar de todos os recursos ofertados pelo nosso projeto. Essas instruções são ativadas por teclas do teclado.
 Na cena de escolha do personagem a tecla "H" é responsável por ativar/desativar o painel com instruções de como alternar entre as duas opções: feminino e masculino.
+
+![press H](https://github.com/user-attachments/assets/f90b6447-5797-40fb-9090-d6f523ff0011)
+
+![Help Panel](https://github.com/user-attachments/assets/984cc19f-6f6e-48fb-9453-d3cc950e8dd1)
+
 Já na cena de jogo optamos por usar a tecla "Z" como gatilho para abrir as instruções presentes.
+
+![Press Z](https://github.com/user-attachments/assets/2ec5fa0b-9fe8-45c7-a73f-e8ba98b65a5f)
+
+Para otimizar nossa cena, depois de acionar uma vez a tecla Z, a instrução informando que essa é a tecla responsável por ativar o painel de ajuda some da tela, mas de igual forma a tecla continua sendo responsável por essa função.
+
+![Z](https://github.com/user-attachments/assets/1880870c-a40d-443e-a0d9-f3ac0cb791b7)
+
+
 
 
 
