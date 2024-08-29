@@ -90,6 +90,20 @@ A experiência única citada anteriormente é a possibilidade de um tuor guiado 
 Para escolha do NPC usamos novamente o mixamo. Dessa vez, o personagem escolhido foi o Joe.
 ![joe](https://github.com/user-attachments/assets/6f5ae254-3574-478f-8feb-40be505b8870)
 
+A implementação de um novo modelo 3D trás consigo a necessidade da configuração de um componente chamado animator (responsável por controlar as condições para a ativação/desativação de uma animação). Para o Joe, achamos interessante implementar duas animações: andando e falando.
+
+![Controller Joe](https://github.com/user-attachments/assets/e3c25b6f-8548-4726-9fea-cfcc44eb2b88)
+
+Quando o usuário escolhe o modo visitante, ao chegar na cena de jogo, é possível ver o NPC vindo em sua direção. A primeira ação do NPC é oferecer um tuor. Conforme imagem abaixo:
+
+![image](https://github.com/user-attachments/assets/d88ed965-e22d-4886-8902-9793a1361fd7)
+
+Se o jogador recusar ele pode continuar usando as outras funcionalidades presentes no nosso app. Já se ele aceitar, o NPC deve dar início as falas programadas anteriormente pelos desenvolvedores para serem ditas em cada ponto.
+
+
+
+Pré definimos alguns "TuorPoints" em diferentes pontos por onde achamos conveniente a ida do usuário acompanhado do NPC.
+
 
 
 ## Resultados
