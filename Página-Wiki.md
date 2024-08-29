@@ -1,6 +1,7 @@
 # CAMPUS 3D INTERATIVO
 
 ## INTRODUÇÃO
+
 É notório que ao longo dos últimos anos as tecnologias vêm desempenhando um crescente e significativo papel no que diz respeito a transformação das formas de ensino tradicionais. Uma vertente não tão comum, mas com grande potencial, é a simulação tridimensional (3D), que pode trazer uma roupagem revolucionária para as interações dentro das instalações do Instituto Federal de Santa Cataria Campus Itajaí.
 
 Através de uma simulação 3D é possível recriar os espaços físicos do Campus com a precisão máxima, modelando espaços como salas de aula, bibliotecas, áreas de convívio, secretaria e até laboratórios o que permite ao usuário explorar virtualmente as dependências do Campus independente de sua localização física.
@@ -49,6 +50,7 @@ Assim como o nosso projeto, esse autor decidiu oferecer aos usuários um ambient
 ## Materiais e Métodos
 
 ### MATERIAIS
+
 Como o projeto final é um aplicativo  os materiais utilizados serão apenas os seguintes softwares:
 
 * Unity;
@@ -60,6 +62,7 @@ Como o projeto final é um aplicativo  os materiais utilizados serão apenas os 
 * Mixamo.
 
 ### MÉTODOS
+
 Ao final da disciplina de PI 2 deu-se início ao planejamento de possíveis melhorias ao resultado final obtido. Após algumas discussões percebeu-se que o melhor caminho era encontrar alternativas que aumentassem a satisfação do usuário com a experiência ofertada.
 Pensando nisso traçamos alguns objetivos e prazos para evitar problemas futuros relacionados ao tempo de execução.
 
@@ -126,19 +129,34 @@ Para otimizar nossa cena, depois de acionar uma vez a tecla Z, a instrução inf
 
 ![Z](https://github.com/user-attachments/assets/1880870c-a40d-443e-a0d9-f3ac0cb791b7)
 
-
-
-
-
 ## Resultados
-[Incluir e comentar sobre: ​​Diagrama final do protótipo, descrição dos testes realizados, apresentação e análise dos resultados dos testes realizados, fotos, diagramas, tabelas comparativas.]
+
+Após a implementação das melhorias propostas, o projeto alcançou vários avanços significativos:
+*A introdução de uma nova cena de cadastro permitiu uma identificação mais personalizada dos usuários, possibilitando a escolha entre três tipos de usuário: visitante, aluno e servidor. Esse cadastro permite personalizar a experiência do usuário.  A interface utiliza componentes como InputField, Button, Dropdown, e imagens para oferecer uma experiência amigável e intuitiva.
+*A inclusão de um minimapa no cenário principal, utilizando uma câmera ortogonal e a UI de Raw Image, melhorou a navegação e orientação dos jogadores dentro do ambiente virtual. A adição da camada "MinimapIgnore" garantiu que elementos indesejados, como tetos dos andares, fossem corretamente ignorados pelo minimapa.
+*Foi implementado um sistema de chat que permite comunicação entre os usuários. A tecla X ativa o campo de chat, permitindo que o usuário digite mensagens, enquanto desativa a movimentação do personagem para evitar conflitos de entrada. Essa funcionalidade foi integrada para proporcionar uma experiência mais imersiva e interativa.
+*Um dos grandes avanços foi a criação de uma experiência guiada por um NPC (Joe) para os visitantes. O NPC conduz os usuários em um tour pelos pontos de interesse do campus, oferecendo uma visão geral da infraestrutura. Para isso, foi necessária a criação de um novo modelo 3D para o NPC e a configuração de um Animator que controla suas animações de andar e falar. Inicialmente, tentamos utilizar o sistema AI Navigation da Unity para controlar a movimentação do NPC. No entanto, problemas com a implementação levaram à decisão de controlar a movimentação via script. Foram definidos pontos de tour pelo campus, que o NPC segue para realizar o tour guiado. Isso proporcionou maior controle sobre o comportamento do NPC e uma experiência mais previsível para o usuário.
+*Para facilitar a usabilidade, foram criadas instruções que podem ser ativadas durante o jogo. A tecla H exibe um painel de ajuda na cena de escolha de personagem, enquanto a tecla Z ativa instruções na cena de jogo. A otimização foi feita para que, após a primeira ativação da tecla Z, a mensagem de instrução sumisse, mas a funcionalidade do painel de ajuda permanecesse ativa.
+
 
 ## Conclusão
+
+O projeto alcançou significativos avanços ao implementar melhorias focadas em aumentar a satisfação do usuário. A criação de uma cena de cadastro personalizada, a integração de um minimapa e um sistema de chat, e a implementação de um tour guiado por um NPC são exemplos de funcionalidades que enriquecem a experiência do usuário. Além disso, a introdução de instruções integradas facilita a navegação e o uso dos recursos disponíveis, proporcionando uma experiência mais intuitiva e acessível.
+
 ### Dificuldades encontradas
-[Apresente as dificuldades durante o longo desenvolvimento do seu trabalho.]
+
+Durante o desenvolvimento do projeto, enfrentamos algumas dificuldades, principalmente relacionadas à falta de materiais de consulta específicos para algumas tecnologias utilizadas. A implementação do sistema de navegação AI Navigation apresentou desafios inesperados, o que levou à decisão de optar por uma abordagem mais controlada via script. Além disso, a integração de várias funcionalidades novas em um projeto existente exigiu um cuidado extra para evitar conflitos e garantir uma experiência de usuário coesa.
 
 ### Sugestões para trabalhos futuros
-[Apresente suas sugestões de trabalhos futuros.]
+Para trabalhos futuros, sugerimos:
+*Desenvolver experiências mais personalizadas para cada tipo de usuário (visitante, aluno, servidor), ajustando os conteúdos e as interações baseadas na escolha feita no cadastro.
+*Continuar aprimorando a funcionalidade de uso em rede, garantindo que múltiplos usuários possam interagir simultaneamente no ambiente virtual sem problemas de conectividade.
+*Explorar o uso de inteligência artificial para melhorar a interação do NPC com os usuários, tornando o tour mais dinâmico e responsivo às ações do jogador.
+***Expansão do Conteúdo Educacional:** Incluir mais pontos de interesse no tour guiado, integrando informações educativas e interativas para enriquecer a experiência dos usuários, especialmente para os visitantes.
 
 ## Referências
-[Inserir todas as referências utilizadas. Sugira-se o uso do site referenciabibliografica.net para a geração das referências. Veja o exemplo abaixo.]
+*Unity Documentation. "NavMesh - Unity Documentation". Disponível em: https://docs.unity3d.com/Manual/class-NavMesh.html.
+*Photon Engine. "Photon Unity Networking - PUN 2". Disponível em: https://www.photonengine.com/en-US/PUN.
+*Mixamo. "Mixamo Character Animation". Disponível em: https://www.mixamo.com/.
+*IFSC. "Instituto Federal de Santa Catarina". Disponível em: https://www.ifsc.edu.br/.
+
