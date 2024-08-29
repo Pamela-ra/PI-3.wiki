@@ -94,15 +94,22 @@ A implementação de um novo modelo 3D trás consigo a necessidade da configura�
 
 ![Controller Joe](https://github.com/user-attachments/assets/e3c25b6f-8548-4726-9fea-cfcc44eb2b88)
 
-Quando o usuário escolhe o modo visitante, ao chegar na cena de jogo, é possível ver o NPC vindo em sua direção. A primeira ação do NPC é oferecer um tuor. Conforme imagem abaixo:
+Quando o usuário escolhe o modo visitante, ao chegar na cena de jogo, é possível ver o NPC e é necessário aproximar-se dele para que ele possa oferecer um tuor. Conforme imagem abaixo:
 
 ![image](https://github.com/user-attachments/assets/d88ed965-e22d-4886-8902-9793a1361fd7)
 
 Se o jogador recusar ele pode continuar usando as outras funcionalidades presentes no nosso app. Já se ele aceitar, o NPC deve dar início as falas programadas anteriormente pelos desenvolvedores para serem ditas em cada ponto.
+Para permitir a navegação do NPC pelo Campus, inicialmente tentamos usar um Asset da Unity chamado AI Navigation, que é um sistema de navegação que permite a criação de personagens que podem se mover de forma inteligente pelo ambiente. Mas depois de algumas tentativas falhas decidimos controlar a movimentação do NPC através de um script.
+ 
+![problema 1, navmesh](https://github.com/user-attachments/assets/cfedf556-cca7-486c-9311-8e6d9aefa41d)
+![problema 2, navmesh](https://github.com/user-attachments/assets/ad795c54-0312-46ef-8d8b-670823711a0d)
+![problema 3, navmesh](https://github.com/user-attachments/assets/a02d2ae6-c339-4c50-aacc-4991a9df5e54)
 
+Diante disso, pré definimos alguns "TuorPoints" em diferentes pontos por onde achamos conveniente a ida do usuário acompanhado do NPC. Integrando todas essas informações e configurando o que chamamos de chatLines foi possível completar mais esse objetivo do projeto.
 
-
-Pré definimos alguns "TuorPoints" em diferentes pontos por onde achamos conveniente a ida do usuário acompanhado do NPC.
+Conforme o planejado, o próximo passo foi criar "instruções" integradas a cena para permitir que novos usuários consigam desfrutar de todos os recursos ofertados pelo nosso projeto. Essas instruções são ativadas por teclas do teclado.
+Na cena de escolha do personagem a tecla "H" é responsável por ativar/desativar o painel com instruções de como alternar entre as duas opções: feminino e masculino.
+Já na cena de jogo optamos por usar a tecla "Z" como gatilho para abrir as instruções presentes.
 
 
 
